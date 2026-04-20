@@ -1,0 +1,39 @@
+.footer { background: var(--choc-dark); border-top: 3px solid var(--accent); margin-top: auto; }
+
+.footer__inner {
+  display: grid; grid-template-columns: 1.5fr 2fr; gap: 60px; padding: 60px 0 40px;
+}
+
+.footer__brand { display: flex; flex-direction: column; gap: 16px; }
+.footer__logo { display: flex; align-items: center; gap: 10px; }
+.logo-mark {
+  width: 30px; height: 30px; background: var(--accent); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif; font-weight: 700; font-size: 16px; border-radius: 50%;
+}
+.logo-text { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 16px; color: #fff; }
+.footer__brand p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.6; max-width: 280px; }
+
+.footer__social { display: flex; gap: 8px; }
+.footer__social a {
+  width: 36px; height: 36px; border-radius: var(--radius-sm);
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.6); transition: var(--transition);
+}
+.footer__social a:hover { color: var(--warm-orange); border-color: var(--warm-orange); background: rgba(192,98,42,0.15); }
+
+.footer__links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.footer__links > div { display: flex; flex-direction: column; gap: 10px; }
+.footer__links h5 {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--warm-orange); margin-bottom: 4px; font-family: 'Lato', sans-serif;
+}
+.footer__links a { font-size: 14px; color: rgba(255,255,255,0.55); transition: var(--transition); }
+.footer__links a:hover { color: #fff; }
+
+.footer__bottom { border-top: 1px solid rgba(255,255,255,0.1); padding: 20px 0; }
+.footer__bottom span { font-size: 13px; color: rgba(255,255,255,0.35); }
+
+@media (max-width: 768px) { .footer__inner { grid-template-columns: 1fr; gap: 40px; } }
+@media (max-width: 480px) { .footer__links { grid-template-columns: 1fr 1fr; } }
